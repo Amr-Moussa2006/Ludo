@@ -15,7 +15,7 @@ import random
 from dataclasses import dataclass
 from typing import List, Optional, Sequence, Tuple
 
-from board_state import (
+from .board import (
     BoardState,
     HOME,
     SAFE_TILES,
